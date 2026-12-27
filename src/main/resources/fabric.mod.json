@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "black_hole_remote",
+  "version": "${version}",
+  "name": "Black Hole Remote",
+  "description": "A client-side cinematic black-hole visual effect prototype for singleplayer.",
+  "authors": ["ChatGPT"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.blackholeremote.BlackHoleRemoteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
